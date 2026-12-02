@@ -1,0 +1,9 @@
+# ninja log v6
+15	255	8177487439564234	SmartLibrary_autogen/timestamp	a6dfd85db8235aaf
+15	255	8177487439564234	SmartLibrary_autogen/mocs_compilation.cpp	a6dfd85db8235aaf
+15	255	8177487439564234	C:/Projects/Smart-Library-Management-System/build/SmartLibrary_autogen/timestamp	a6dfd85db8235aaf
+15	255	8177487439564234	C:/Projects/Smart-Library-Management-System/build/SmartLibrary_autogen/mocs_compilation.cpp	a6dfd85db8235aaf
+258	344	8177487440023278	CMakeFiles/SmartLibrary.dir/SmartLibrary_autogen/mocs_compilation.cpp.obj	382eca6d7254c459
+278	2316	8177487440339306	CMakeFiles/SmartLibrary.dir/src/ui/MainWindow.cpp.obj	b9384dc2ce3299c
+266	2383	8177487440233246	CMakeFiles/SmartLibrary.dir/src/main.cpp.obj	45eb662592443ca0
+2384	2556	8177487461408371	SmartLibrary.exe	1180cdc96904b3ed

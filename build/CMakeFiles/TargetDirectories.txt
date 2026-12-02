@@ -1,0 +1,5 @@
+C:/Projects/Smart-Library-Management-System/build/CMakeFiles/SmartLibrary.dir
+C:/Projects/Smart-Library-Management-System/build/CMakeFiles/edit_cache.dir
+C:/Projects/Smart-Library-Management-System/build/CMakeFiles/rebuild_cache.dir
+C:/Projects/Smart-Library-Management-System/build/CMakeFiles/SmartLibrary_autogen_timestamp_deps.dir
+C:/Projects/Smart-Library-Management-System/build/CMakeFiles/SmartLibrary_autogen.dir
